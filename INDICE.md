@@ -287,7 +287,7 @@
 - [Art. 211.](art-211.md)
 - [Art. 212.](art-212.md)
 - [Capo II · Riscossione mediante ruolo](altro/chp_LXXIII.md)
-- [Articolo 213](art-213.md)
+- [Art. 213.](art-213.md)
 - [Art. 214.](art-214.md)
 - [Art. 215.](art-215.md)
 - [Art. 216.](art-216.md)
