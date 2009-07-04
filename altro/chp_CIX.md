@@ -1,1 +1,1 @@
-## PARTE X · DISPOSIZIONI FINALI E ABROGAZIONI
+## Capo II · Riversamento del riscosso dall'erario a terzi

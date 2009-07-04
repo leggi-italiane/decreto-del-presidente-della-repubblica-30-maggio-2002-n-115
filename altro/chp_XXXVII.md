@@ -1,1 +1,1 @@
-## Capo VII · Revoca del decreto di ammissione al patrocinio
+## Capo VI · Effetti dell'ammissione al patrocinio

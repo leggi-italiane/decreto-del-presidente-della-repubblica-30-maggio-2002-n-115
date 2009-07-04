@@ -1,9 +1,7 @@
 ## Art. 227-ter.
 
-(Riscossione a mezzo ruolo).
+(Riscossione mediante ruolo).
 
-1. Entro un mese dal passaggio in giudicato o dalla definitivita' del provvedimento da cui sorge l'obbligo, l'ufficio procede all'iscrizione a ruolo.
+1. Entro un mese dalla data del passaggio in giudicato della sentenza o dalla data in cui e' divenuto definitivo il provvedimento da cui sorge l'obbligo o, per le spese di mantenimento, cessata l'espiazione in istituto, l'ufficio ovvero, a decorrere dalla data di stipula della convenzione prevista dall'articolo 1, comma 367, della legge 24 dicembre 2007, n. 244, e successive modificazioni, e per i crediti ivi indicati, la societa' Equitalia Giustizia Spa procede all'iscrizione a ruolo.
 
-2. L'agente della riscossione notifica al debitore una comunicazione con l'intimazione a pagare l'importo dovuto nel termine di un mese e contestuale cartella di pagamento contenente l'intimazione ad adempiere entro il termine di giorni venti successivi alla scadenza del termine di cui alla comunicazione con l'avvertenza che in mancanza si procedera' ad esecuzione forzata.
-
-3. Se il ruolo e' ripartito in piu' rate, l'intimazione ad adempiere contenuta nella cartella di pagamento produce effetti relativamente a tutte le rate.
+2. L'agente della riscossione procede alla riscossione spontanea a mezzo ruolo ai sensi dell'articolo 32, comma 1, lettera a), del decreto legislativo 26 febbraio 1999, n. 46. Si applica l'articolo 25, comma 2, del decreto del Presidente della Repubblica 29 settembre 1973, n. 602.

@@ -1,1 +1,1 @@
-## Capo VIII · Disposizioni particolari per il patrocinio a spese dello Stato nel processo tributario
+## Capo VII · Revoca del provvedimento di ammissione al patrocinio
