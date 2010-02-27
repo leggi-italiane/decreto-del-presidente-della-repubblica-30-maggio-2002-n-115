@@ -4,9 +4,9 @@ Diritto di copia
 
 Su supporto diverso da quello cartaceo
 
-Tipo di supporto forfettizzato
+Tipo di supporto
 
-Diritto di copia
+Diritto di copia forfettizzato
 
 1
 

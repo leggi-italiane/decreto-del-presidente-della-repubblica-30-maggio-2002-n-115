@@ -66,6 +66,6 @@ euro 11,81 piu' euro 7,09 ogni ulteriori 100 pagine o frazione di 100
 
 euro 5,90
 
-euro 17,71 piu' euro7,09 ogni ulteriori 100 pagine o frazione di 100
+euro 17,71 piu' euro 7,09 ogni ulteriori 100 pagine o frazione di 100
 
 L'importo della colonna 3 e' stato sostituito con il nuovo importo previsto dalla Tabella, punto 6, allegata all'art. 9 della Legge n. 488/1999.

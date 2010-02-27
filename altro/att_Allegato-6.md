@@ -2,9 +2,9 @@
 
 Diritto di copia senza certificazione di conformita'
 
-Numero pagine forfettizzato
+Numero pagine
 
-Diritto di copia
+Diritto di copia forfettizzato
 
 1
 
@@ -32,4 +32,4 @@ euro 14,16
 
 Oltre le 100
 
-euro14,16 piu' euro 5,90 ogni ulteriori 100 pagine o frazione di 100
+euro 14,16 piu' euro 5,90 ogni ulteriori 100 pagine o frazione di 100
