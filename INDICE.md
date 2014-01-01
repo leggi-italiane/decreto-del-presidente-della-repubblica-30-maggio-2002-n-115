@@ -145,6 +145,7 @@
 - [Art. 104.](art-104.md)
 - [Art. 105.](art-105.md)
 - [Art. 106.](art-106.md)
+- [Art. 106-bis.](art-106-bis.md)
 - [Capo VI · Effetti dell'ammissione al patrocinio](altro/chp_XXXVII.md)
 - [Art. 107.](art-107.md)
 - [Art. 108.](art-108.md)
