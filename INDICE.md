@@ -24,6 +24,7 @@
 - [Art. 16. · (L) Omesso o insufficiente pagamento del contributo unificato](art-016.md)
 - [Art. 17.](art-017.md)
 - [Art. 18.](art-018.md)
+- [Art. 18-bis. · (Pubblicita' sul portale delle vendite pubbliche)](art-018-bis.md)
 - [V](altro/chp_V.md)
 - [Art. 19.](art-019.md)
 - [Art. 20.](art-020.md)
