@@ -330,6 +330,7 @@
 - [Art. 236.](art-236.md)
 - [Art. 237.](art-237.md)
 - [Art. 238.](art-238.md)
+- [Art. 238-bis.](art-238-bis.md)
 - [Art. 239.](art-239.md)
 - [Titolo V · Disposizioni particolari per sanzioni amministrative pecuniarie](altro/chp_LXXXV.md)
 - [Art. 240.](art-240.md)
