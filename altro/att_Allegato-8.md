@@ -14,28 +14,28 @@ Diritto di copia forfettizzato
 
 Per ogni cassetta fonografica di 60 minuti o di durata inferiore
 
-euro 3,84
+euro 3,87
 
 Per ogni cassetta fonografica di 90 minuti
 
-euro 5,76
+euro 5,81
 
 Per ogni cassetta videofonografica di 120 minuti o di durata inferiore
 
-euro 6,41
+euro 6,46
 
 Per ogni cassetta videofonografica di 180 minuti
 
-euro 7,69
+euro 7,75
 
 Per ogni cassetta videofonografica di 240 minuti
 
-euro 9,62
+euro 9,70
 
 Per ogni dischetto informatico da 1,44 MB
 
-euro 4,50
+euro 4,54
 
 Per ogni compact disk
 
-euro 320,48
+euro 323,04
