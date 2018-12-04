@@ -179,6 +179,7 @@
 - [Art. 128.](art-128.md)
 - [Art. 129.](art-129.md)
 - [Art. 130.](art-130.md)
+- [Art. 130-bis.](art-130-bis.md)
 - [Capo VI · Effetti dell'ammissione al patrocinio](altro/chp_XLV.md)
 - [Art. 131.](art-131.md)
 - [Art. 132.](art-132.md)
