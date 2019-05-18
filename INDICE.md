@@ -159,6 +159,7 @@
 - [Art. 114.](art-114.md)
 - [XXXIX](altro/chp_XXXIX.md)
 - [art. 115](art-115.md)
+- [Art. 115-bis.](art-115-bis.md)
 - [Art. 116.](art-116.md)
 - [Art. 117.](art-117.md)
 - [Art. 118.](art-118.md)
