@@ -12,24 +12,20 @@ Diritto di copia forfettizzato
 
 1-4
 
-euro 0,97
+euro 0,98
 
 5-10
 
-euro 1,94
+euro 1,97
 
 11-20
 
-euro 3,87
+euro 3,92
 
 21-50
 
-euro 7,75
+euro 7,86
 
-51-100
+51-100 Oltre le 100
 
-euro 15,50
-
-Oltre le 100
-
-euro 15,50 piu' euro 6,46 ogni ulteriori 100 pagine o frazione di 100
+euro 15,72 euro 15,72 piu' euro 6,55 ogni ulteriori 100 pagine o frazione di 100
