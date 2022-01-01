@@ -86,7 +86,6 @@
 - [Art. 62.](art-062.md)
 - [Art. 63.](art-063.md)
 - [XXI](altro/chp_XXI.md)
-- [Art. 64.](art-064.md)
 - [Art. 65.](art-065.md)
 - [Art. 66.](art-066.md)
 - [Art. 67. · (L) Indennita' degli esperti dei tribunali di sorveglianza](art-067.md)
