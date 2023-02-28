@@ -262,7 +262,6 @@
 - [Capo VI · Pagamenti con modalita' telematica](altro/chp_LXIV.md)
 - [Art. 190.](art-190.md)
 - [LXV](altro/chp_LXV.md)
-- [Art. 191.](art-191.md)
 - [Art. 192.](art-192.md)
 - [Art. 193.](art-193.md)
 - [Art. 194.](art-194.md)
