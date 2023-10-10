@@ -7,3 +7,5 @@
 2. Quando sussiste il segreto sugli atti di indagine o sulla iscrizione della notizia di reato, il decreto di pagamento e' titolo provvisoriamente esecutivo ed e' comunicato alle parti e al beneficiario in conformita' a quanto previsto dalla disposizione di cui all'articolo 168, comma 3.
 
 3. Avverso il decreto di pagamento e' ammessa opposizione ai sensi dell'articolo 170.
+
+3-bis. L'importo delle spese relative alle operazioni di intercettazione e' specificamente annotato nel foglio delle notizie di cui all'articolo 280
