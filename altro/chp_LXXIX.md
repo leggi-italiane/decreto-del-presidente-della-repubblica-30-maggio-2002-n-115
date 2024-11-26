@@ -1,1 +1,1 @@
-## Titolo II-bis · Disposizioni generali per spese di mantenimento in carcere, spese processuali, pene pecuniarie, sanzioni amministrative pecuniarie e sanzioni pecuniarie processuali nel processo civile e penale Capo I riscossione mediante ruolo
+## Capo VI · Rinvio a disposizioni relative ad altre entrate dello Stato

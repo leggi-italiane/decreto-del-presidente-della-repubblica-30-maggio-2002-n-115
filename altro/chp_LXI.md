@@ -1,1 +1,1 @@
-## Capo III · Adempimenti dei soggetti che eseguono il pagamento
+## Capo II · Adempimenti degli uffici che dispongono il pagamento
