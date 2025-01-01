@@ -1,41 +1,35 @@
-## Allegato 8 (Art. 269)
+## Allegato 8 (Artt. 269 e 269-bis)
 
-Diritto di copia
+Diritto forfetizzato di copia su supporto diverso da quello cartaceo
 
-Su supporto diverso da quello cartaceo
+e diritto di trasmissione con modalita' telematica.
 
-Tipo di supporto
+\+=============================+=========================+
 
-Diritto di copia forfettizzato
+|Modalita' di rilascio e tipo | |
 
-1
+| di supporto | Diritto forfetizzato |
 
-2
+\+=============================+=========================+
 
-Per ogni cassetta fonografica di 60 minuti o di durata inferiore
+|Riversamento su strumenti di | |
 
-euro 3,92
+| memorizzazione di massa | |
 
-Per ogni cassetta fonografica di 90 minuti
+| fisici (chiavetta USB, CD, |Euro 25 per ogni supporto|
 
-euro 5,89
+| DVD) | di dati |
 
-Per ogni cassetta videofonografica di 120 minuti o di durata inferiore
+\+-----------------------------+-------------------------+
 
-euro 6,55
+| Trasmissione con modalita' | |
 
-Per ogni cassetta videofonografica di 180 minuti
+| telematica (tramite posta | |
 
-euro 7,86
+| elettronica, posta | |
 
-Per ogni cassetta videofonografica di 240 minuti
+| elettronica certificata o | Euro 8 per ogni |
 
-euro 9,84
+| portali) | trasmissione di dati |
 
-Per ogni dischetto informatico da 1,44 MB
-
-euro 4,60
-
-Per ogni compact disk
-
-euro 327,56
+\+-----------------------------+-------------------------+
