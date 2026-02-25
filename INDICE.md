@@ -196,7 +196,6 @@
 - [Art. 140.](art-140.md)
 - [Art. 141.](art-141.md)
 - [Titolo V · Estensione, a limitati effetti, della disciplina del patrocinio a spese dello Stato prevista nel titolo IV](altro/chp_XLVIII.md)
-- [Art. 142.](art-142.md)
 - [Art. 143.](art-143.md)
 - [Art. 144.](art-144.md)
 - [Art. 145.](art-145.md)
