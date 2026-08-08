@@ -233,7 +233,7 @@
 - [Art. 167.](art-167.md)
 - [Capo II · Decreto di pagamento emesso dal magistrato](altro/chp_LVIII.md)
 - [Art. 168.](art-168.md)
-- [Art. 168-bis.](art-168-bis.md)
+- [art. 168-bis](art-168-bis.md)
 - [Art. 169.](art-169.md)
 - [Art. 170.](art-170.md)
 - [Art. 171.](art-171.md)
