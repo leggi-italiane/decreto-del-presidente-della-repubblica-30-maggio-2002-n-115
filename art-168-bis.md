@@ -18,4 +18,4 @@
 
 3-bis. L'importo delle spese relative alle operazioni di intercettazione e' specificamente annotato nel foglio delle notizie di cui all'articolo 280.
 
-3-ter. Per tutto quanto attiene agli ulteriori diritti del prestatore del servizio per il caso di ritardo nel pagamento, inclusa la misura degli interessi e il rimborso forfettario, si applica il decreto legislativo 9 ottobre 2002, n. 231, come modificato dal decreto legislativo 9 novembre 2012, n. 192, recante modifiche al decreto legislativo 9 ottobre 2002, n. 231, per l'integrale recepimento della direttiva 2011/7/UE del Parlamento europeo e del Consiglio, del 16 febbraio 2011, relativa alla lotta contro i ritardi di pagamento nelle transazioni commerciali, a norma dell'articolo 10, comma 1, della legge 11 novembre 2011, n. 180.
+3-ter. Per tutto quanto attiene agli ulteriori diritti del prestatore del servizio per il caso di ritardo nel pagamento, inclusa la misura degli interessi e il rimborso forfettario, si applica il decreto legislativo 9 ottobre 2002, n. 231 ....
